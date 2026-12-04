@@ -5,6 +5,7 @@ I'm a Biotechnology student at ITMO University who is gradually moving deeper in
 ## My projects
 
 - [vtools-genomics](https://github.com/ladachr-dot/vtools-genomics) — genomic utilities.
+- [glp1-gip-gcgr-clinical-trials](https://github.com/ladachr-dot/glp1-gip-gcgr-clinical-trials) — analysis of clinical development of GLP-1/GIP/GCGR agonists using open ClinicalTrials.gov data (Python, pandas). Hackathon project.
 
 <!--
 ## Current focus
